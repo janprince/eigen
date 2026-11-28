@@ -198,3 +198,40 @@ h2 { font-size: clamp(32px, 3.4vw, 46px); letter-spacing: -.05em; font-weight: 6
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Privacy policy */
+.policy { padding-block: 72px 96px; }
+.policy-head { padding-bottom: 44px; border-bottom: 1px solid var(--line); }
+.policy-head .section-label { color: var(--blue); }
+.policy-head h1 { font-size: clamp(44px, 5.4vw, 72px); }
+.policy-meta { margin-top: 20px; color: var(--muted); font-size: 14px; }
+.policy-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 72px; padding-top: 48px; }
+.policy-toc { display: block; width: auto; position: sticky; top: 32px; align-self: start; font-size: 13px; }
+.policy-toc > p { font-weight: 700; margin-bottom: 14px; }
+.policy-toc ol { margin: 0; padding-left: 20px; color: var(--muted); line-height: 2.1; }
+.policy-toc a { text-decoration: none; }
+.policy-toc a:hover { color: var(--blue); }
+.policy-body { max-width: 720px; font-size: 15px; line-height: 1.85; }
+.policy-body p, .policy-body ul, .policy-body address { margin: 0 0 16px; }
+.policy-body .policy-intro { font-size: 17px; }
+.policy-body section { padding-top: 36px; margin-top: 36px; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+.policy-body h2 { font-size: 26px; letter-spacing: -.03em; margin-bottom: 18px; }
+.policy-body h3 { font-size: 17px; font-weight: 700; margin: 26px 0 10px; }
+.policy-body ul { padding-left: 22px; }
+.policy-body li + li { margin-top: 8px; }
+.policy-body address { font-style: normal; }
+.policy-body a { color: var(--blue); text-underline-offset: 3px; }
+.policy-body a:hover { color: var(--blue-hover); }
+.legal a { text-underline-offset: 3px; }
+.legal a:hover { color: var(--blue); }
+@media (max-width: 900px) {
+  .policy-layout { grid-template-columns: 1fr; gap: 8px; padding-top: 32px; }
+  .policy-toc { position: static; padding: 22px 24px; background: var(--surface); border-radius: 16px; }
+}
+@media (max-width: 700px) {
+  .policy { padding-block: 40px 64px; }
+  .policy-head { padding-bottom: 32px; }
+  .policy-body { font-size: 14.5px; }
+  .policy-body .policy-intro { font-size: 16px; }
+  .policy-body h2 { font-size: 22px; }
+}
