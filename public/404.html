@@ -1,21 +1,31 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Page not found — Eigen</title>
-  <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/styles.css">
-</head>
-<body>
-  <main class="wrap section">
-    <a class="brand" href="/" aria-label="Eigen home"><img src="/assets/eigen-wordmark.webp" width="588" height="161" alt="Eigen"></a>
-    <div class="section">
-      <h1>Page not found.</h1>
-      <p style="margin-block:24px;line-height:1.8;color:var(--muted)">The page may have moved, or the address may be incorrect.</p>
-      <a class="button" href="/">Return to Eigen</a>
-    </div>
-  </main>
-</body>
+<html lang="en-GH">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#e4e7eb">
+    <title>Page not found | Eigen</title>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="preload" href="/assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/field.js" defer></script>
+  </head>
+  <body class="plain">
+    <header class="top">
+      <div class="site-header wrap">
+        <a class="brand" href="/" aria-label="Eigen home">
+          <img src="/assets/eigen-wordmark-black.webp" width="588" height="161" alt="Eigen">
+        </a>
+      </div>
+    </header>
+    <main>
+      <div class="page-head wrap">
+        <h1>This page isn’t here.</h1>
+        <p>It may have moved, or the address may have a typo.</p>
+        <a class="button" href="/">Go to the Eigen homepage</a>
+      </div>
+      <canvas class="field" id="field" aria-hidden="true"></canvas>
+    </main>
+  </body>
 </html>

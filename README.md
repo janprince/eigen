@@ -1,6 +1,6 @@
 # Eigen website
 
-A static company website for **eigenroot.com**, built with HTML and CSS. The site has no framework, build step, runtime dependencies, forms, analytics or external font requests.
+A static company website for **eigenroot.com**, built with HTML, CSS and one small script. The site has no framework, build step, runtime dependencies, forms, analytics or external font requests.
 
 ## Deploy to Vercel
 
@@ -39,24 +39,30 @@ python3 -m http.server 3000 --directory public
 
 Open `http://localhost:3000`. Use a local web server rather than opening the HTML directly, because asset URLs start at `/`.
 
+## The design
+
+Eigen stays black, white and silver, with one pink (`--hold`) for whatever holds steady: the still line in the hero, the payment GRID holds, what is live today. GRID's navy and amber appear only in GRID's own section, because the product brings its own colour.
+
+- **The hero field** (`public/field.js`) is a lattice of arrows under a shear. Every arrow turns except the horizontal row, which is the shear's eigenvector. It sways once on load and then follows the pointer. With `prefers-reduced-motion` it stays still.
+- **The arrow shape** is the middle bar of the Eigen logo. Buttons, the job diagram and the status markers use it too.
+- **Type** is Manrope throughout, subset to Latin plus ₵.
+
 ## Edit the website
 
-- Page copy, services, company details and email links: `public/index.html`.
-- Colours, spacing, layout and typography: `public/styles.css`.
-- Images, icons and the locally hosted Manrope font: `public/assets/`.
-- Hosting configuration: `vercel.json`. Hostname redirects are managed in Vercel’s Domains settings.
-- Search and link previews: metadata in `public/index.html`, plus `public/sitemap.xml`, `public/robots.txt` and `public/assets/social-preview.png`.
+- Page copy: `public/index.html`. "Where GRID is today" and the two labels in the GRID section ("Live now", "Opening next in Accra") need updating when home services open.
+- Colours, spacing, layout and type: `public/styles.css`.
+- Privacy policy and 404: `public/privacy.html`, `public/404.html`. They share the same header and styles.
+- Security headers and font caching: `vercel.json`. The Content-Security-Policy allows only this site's own files, so an inline `<style>`, an inline script or a third-party embed will be blocked until the policy changes.
+- Share image: `public/assets/social-preview.png` (1200 × 630).
 
-To change the email address, replace every occurrence of `info@eigenroot.com` in `public/index.html`, including all three `mailto:` links. Keep the URL-encoded subject `Enquiry%20for%20Eigen` or update it deliberately.
-
-The footer's copyright year is static. Update it when appropriate. If the primary domain changes, also update canonical/social URLs, the sitemap, robots file and the domain redirect in Vercel’s Domains settings.
+The email address `info@eigenroot.com` appears in the structured data, the contact link and the privacy policy. The copyright year is static.
 
 ## Assets and licensing
 
-The Eigen wordmark and symbol come from the supplied brand assets. Only empty canvas was trimmed and web formats prepared; the design has not been redrawn. The decorative hero treatment uses static CSS layers of the existing symbol.
+The wordmarks come from the supplied brand asset, recoloured to black and white on a transparent background; they have not been redrawn. The app screens come from GRID's store graphics and the photo from `grid-web`.
 
-Manrope is self-hosted under the SIL Open Font License. Its license is included at `public/assets/fonts/OFL.txt`. Source: [Google Fonts Manrope](https://github.com/google/fonts/tree/main/ofl/manrope).
+Manrope is self-hosted under the SIL Open Font License, included at `public/assets/fonts/OFL.txt`. Source: [Google Fonts Manrope](https://github.com/google/fonts/tree/main/ofl/manrope).
 
 ## Public information
 
-The website displays the Eigen brand, the legal name EIGEN ROOT TECH LTD, Accra, Ghana, and the confirmed email address. GRID is listed as an upcoming home services product for Ghana, starting with home cleaning and laundry. Other private products, phone numbers, the premises address and registration documents are not included.
+The website displays the Eigen brand, the legal name EIGEN ROOT TECH LTD, Accra, Ghana, and the confirmed email address. It describes GRID and GRID Pro as they stood on 13 December 2026: bill payments and both Android apps live, home services not yet open. GRID's 15% fee is public on the GRID Pro store listing. Other private products, phone numbers, the premises address and registration documents are not included.

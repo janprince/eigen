@@ -1,152 +1,228 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GH">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101827">
-    <title>Eigen — Software and digital products</title>
-    <meta name="description" content="Eigen is a technology company in Accra, Ghana. We develop software and digital products, and provide custom development, backend integrations and ongoing support.">
+    <meta name="theme-color" content="#e4e7eb">
+    <title>Eigen: software for running a home in Ghana</title>
+    <meta name="description" content="Eigen is a technology company in Accra, Ghana. We build GRID, one app where households pay their bills with Mobile Money and, soon, book vetted professionals for the home.">
     <link rel="canonical" href="https://www.eigenroot.com/">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_GH">
     <meta property="og:site_name" content="Eigen">
-    <meta property="og:title" content="Eigen — We build useful software.">
-    <meta property="og:description" content="Software and digital products for people and businesses. Built in Accra, Ghana.">
+    <meta property="og:title" content="We build software for running a home in Ghana.">
+    <meta property="og:description" content="Eigen is the Accra company behind GRID, one app for household bills and home services.">
     <meta property="og:url" content="https://www.eigenroot.com/">
     <meta property="og:image" content="https://www.eigenroot.com/assets/social-preview.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Eigen. We build useful software. eigenroot.com">
+    <meta property="og:image:alt" content="Eigen. We build software for running a home in Ghana.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Eigen — We build useful software.">
-    <meta name="twitter:description" content="Software and digital products for people and businesses. Built in Accra, Ghana.">
+    <meta name="twitter:title" content="We build software for running a home in Ghana.">
+    <meta name="twitter:description" content="Eigen is the Accra company behind GRID, one app for household bills and home services.">
     <meta name="twitter:image" content="https://www.eigenroot.com/assets/social-preview.png">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="64x64">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-    <link rel="preload" href="/assets/fonts/Manrope-Variable.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="/assets/fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles.css">
+    <script src="/field.js" defer></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.eigenroot.com/#org",
+          "name": "Eigen",
+          "legalName": "EIGEN ROOT TECH LTD",
+          "url": "https://www.eigenroot.com/",
+          "logo": "https://www.eigenroot.com/assets/apple-touch-icon.png",
+          "email": "info@eigenroot.com",
+          "address": { "@type": "PostalAddress", "addressLocality": "Accra", "addressCountry": "GH" }
+        },
+        {
+          "@type": "MobileApplication",
+          "name": "GRID",
+          "operatingSystem": "Android",
+          "applicationCategory": "LifestyleApplication",
+          "url": "https://play.google.com/store/apps/details?id=com.grid.home",
+          "publisher": { "@id": "https://www.eigenroot.com/#org" }
+        },
+        {
+          "@type": "MobileApplication",
+          "name": "GRID Pro",
+          "operatingSystem": "Android",
+          "applicationCategory": "BusinessApplication",
+          "url": "https://play.google.com/store/apps/details?id=com.grid.pro",
+          "publisher": { "@id": "https://www.eigenroot.com/#org" }
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header wrap">
-      <a class="brand" href="/" aria-label="Eigen home">
-        <img src="/assets/eigen-wordmark.webp" width="588" height="161" alt="Eigen" fetchpriority="high">
-      </a>
-      <nav aria-label="Main navigation">
-        <a href="#products">Products</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#about">About</a>
-        <a class="nav-contact" href="#contact">Contact</a>
-      </nav>
+
+    <header class="top">
+      <div class="site-header wrap">
+        <a class="brand" href="/" aria-label="Eigen home">
+          <img src="/assets/eigen-wordmark-black.webp" width="588" height="161" alt="Eigen" fetchpriority="high">
+        </a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="#grid">GRID</a>
+          <a class="nav-wide" href="#grid-pro">GRID Pro</a>
+          <a class="nav-wide" href="#how">How it works</a>
+          <a href="#company">Company</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
     </header>
 
     <main id="main">
-      <section class="hero wrap" aria-labelledby="hero-heading">
-        <div class="hero-copy">
-          <h1 id="hero-heading">We build<br>useful software.</h1>
-          <p>Eigen is a technology company based in Accra, Ghana. We develop software and digital products for people and businesses.</p>
-          <div class="hero-actions">
-            <a class="button" href="mailto:info@eigenroot.com?subject=Enquiry%20for%20Eigen">Email Eigen <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="text-link" href="#capabilities">Explore our capabilities</a>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-main wrap">
+        <h1 id="hero-heading">We build software for running a home in Ghana.</h1>
+        <div class="hero-side">
+          <p>Eigen is a technology company in Accra. Our product is GRID, one app where households pay their bills with Mobile Money and, soon, book vetted professionals for the home.</p>
+          <div class="actions">
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.grid.home">Get GRID on Google Play</a>
+            <a class="link" href="#grid">See what it does</a>
           </div>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="art-grid"></div>
-          <div class="art-axis axis-x"></div>
-          <div class="art-axis axis-y"></div>
-          <div class="emblem-stack">
-            <div class="emblem-layer layer-back"></div>
-            <div class="emblem-layer layer-mid"></div>
-            <div class="emblem-layer layer-front"></div>
-          </div>
-          <span class="art-cross cross-top"></span>
-          <span class="art-cross cross-bottom"></span>
-        </div>
-      </section>
+      </div>
 
-      <section class="products section wrap" id="products" aria-labelledby="products-heading">
-        <div class="products-intro">
-          <h2 id="products-heading">Our products</h2>
-          <p>Software for the things that matter in everyday life.</p>
-        </div>
-        <article class="product-feature" aria-labelledby="grid-heading">
-          <div class="product-copy">
-            <span class="product-status">Coming soon</span>
-            <h3 id="grid-heading">GRID</h3>
-            <p class="product-lead">Home services, made simpler.</p>
-            <p>Our upcoming home services platform for Ghana, starting with home cleaning and laundry. We’re building an easier way for households to arrange help at home.</p>
-            <ul class="product-categories" aria-label="Planned GRID services"><li>Home cleaning</li><li>Laundry</li></ul>
-          </div>
-          <div class="grid-identity" aria-hidden="true">
-            <svg class="grid-glyph" viewBox="0 0 100 100" fill="none">
-              <rect width="44" height="44" rx="13.2" fill="white"/>
-              <rect x="56" width="44" height="44" rx="13.2" fill="white"/>
-              <rect y="56" width="44" height="44" rx="13.2" fill="white"/>
-              <rect x="56" y="56" width="44" height="44" rx="13.2" fill="#F4C76A"/>
+      <canvas class="field" id="field" aria-hidden="true"></canvas>
+    </section>
+
+    <section class="name wrap" aria-labelledby="name-heading">
+      <h2 id="name-heading">Why Eigen?</h2>
+      <p>In mathematics, an eigenvector keeps its direction while everything around it is transformed. Move across the field above and one line holds. We build for the parts of life that hold too: light, water and a home that works.</p>
+    </section>
+
+    <section class="grid-panel" id="grid" aria-labelledby="grid-heading">
+      <div class="wrap grid-layout">
+        <div class="grid-copy">
+          <div class="grid-brand">
+            <svg viewBox="224 224 576 576" aria-hidden="true">
+              <path class="g" d="M368 224H728C768 224 800 256 800 296V376H376V648H616V800H352C281 800 224 743 224 672V368C224 288 288 224 368 224ZM504 464H800V624H648V584H504Z"/>
+              <path class="cell" d="M648 656H800V800H648Z"/>
             </svg>
-            <span class="grid-wordmark">GRID</span>
+            <span>GRID</span>
           </div>
-        </article>
-      </section>
+          <h2 id="grid-heading">One app for everything home.</h2>
+          <p class="lead">Power, water, TV, airtime and data each come with their own app or short code. GRID puts them in one place, remembers every meter and account, and takes payment from the household’s own Mobile Money wallet.</p>
 
-      <section class="capabilities section" id="capabilities" aria-labelledby="capabilities-heading">
-        <div class="wrap">
-          <div class="section-intro">
-            <h2 id="capabilities-heading">What we can<br>build together.</h2>
-            <p>Alongside our own products, we help businesses build, connect and maintain their software.</p>
+          <div class="offer">
+            <h3>Bills <span class="state live">Live now</span></h3>
+            <p>ECG prepaid and postpaid, Ghana Water, DStv, GOtv and StarTimes, airtime and data on MTN, Telecel and AT, and Telecel Broadband. GRID adds no fee.</p>
           </div>
-          <div class="services">
-            <article class="service">
-              <svg class="service-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="4" y="5" width="24" height="22" rx="3"/><path d="M4 12h24M10 9h.01M14 9h.01M12 17l-3 3 3 3M20 17l3 3-3 3"/></svg>
-              <h3>Software and<br class="desktop-break"> web applications</h3>
-              <p>Custom applications built around your business needs, from an initial idea to a working product.</p>
-            </article>
-            <article class="service">
-              <svg class="service-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="11" width="9" height="10" rx="2"/><rect x="20" y="3" width="9" height="10" rx="2"/><rect x="20" y="19" width="9" height="10" rx="2"/><path d="M12 16h4V8h4M16 16v8h4"/></svg>
-              <h3>Backend systems<br class="desktop-break"> and integrations</h3>
-              <p>Dependable systems and APIs that connect your tools, move information and keep operations running.</p>
-            </article>
-            <article class="service">
-              <svg class="service-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M27 16a11 11 0 1 1-3.2-7.8M27 5v6h-6M11 16l3 3 7-7"/></svg>
-              <h3>Maintenance<br class="desktop-break"> and support</h3>
-              <p>Ongoing improvements, troubleshooting and technical support to keep your software useful over time.</p>
-            </article>
+          <div class="offer">
+            <h3>Home services <span class="state">Opening next in Accra</span></h3>
+            <p>Home cleaning, laundry, AC servicing and pest control. The price is fixed before booking, and GRID will hold the payment until the household confirms the job is done.</p>
+          </div>
+
+          <div class="actions">
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.grid.home">Get GRID on Google Play</a>
+            <a class="link" href="https://www.grid.com.gh">Visit grid.com.gh</a>
           </div>
         </div>
-      </section>
-
-      <section class="about section wrap" id="about" aria-labelledby="about-heading">
-        <div class="about-title">
-          <p class="section-label">About Eigen</p>
-          <h2 id="about-heading">Product thinking.<br>Practical engineering.</h2>
+        <div class="phones">
+          <img class="phone phone-front" src="/assets/img/grid-pay.webp" width="720" height="1607" loading="lazy" alt="The GRID Pay bills screen, with saved accounts and six kinds of bill">
+          <img class="phone phone-back" src="/assets/img/grid-ecg.webp" width="720" height="1607" loading="lazy" alt="Confirming a GH₵100 ECG top-up in GRID, with the name on the meter and no GRID fee">
         </div>
-        <div class="about-copy">
-          <p>We develop our own digital products and provide software engineering services for businesses.</p>
-          <p>Our focus is on clear design, dependable systems and software that serves a real purpose. Based in Accra, we bring that approach to everything we build.</p>
-          <div class="location"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Accra, Ghana</span></div>
-        </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="contact section" id="contact" aria-labelledby="contact-heading">
-        <div class="wrap contact-inner">
+    <section class="pro" id="grid-pro" aria-labelledby="pro-heading">
+      <div class="wrap pro-layout">
+        <div class="pro-visual">
+          <img class="pro-photo" src="/assets/img/ac-servicing.webp" width="1296" height="864" loading="lazy" alt="Technician opening a wall-mounted AC unit to service it">
+          <img class="phone pro-phone" src="/assets/img/pro-request.webp" width="720" height="1607" loading="lazy" alt="A deep cleaning request in GRID Pro, showing the area, the distance and what the job pays">
+        </div>
+        <div class="pro-copy">
+          <h2 id="pro-heading">GRID Pro brings the work to skilled people.</h2>
+          <p>Cleaners, laundry businesses, AC technicians and pest controllers apply in their own app. They verify their identity with a Ghana Card, then choose the services they offer and the hours they work.</p>
+          <p>Every request shows where the job is and exactly what it pays before they accept. Professionals keep 85% of each job. GRID’s 15% covers finding customers, taking payment and support.</p>
+          <p>Applications are open now, ahead of the first bookings.</p>
+          <div class="actions">
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.grid.pro">Get GRID Pro on Google Play</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-heading">
+      <div class="wrap">
+        <div class="how-head">
+          <h2 id="how-heading">Built to be trusted with money and front doors.</h2>
+          <p>Both apps run on one platform that we design and operate ourselves. This is how it will carry a home service, from the first tap to the professional being paid.</p>
+        </div>
+
+        <div class="how-body">
+        <div class="lanes">
+          <div class="lane-name lane-1" aria-hidden="true">Household</div>
+          <div class="lane-name lane-2" aria-hidden="true">GRID</div>
+          <div class="lane-name lane-3" aria-hidden="true">Professional</div>
+          <ol>
+            <li class="step s1"><b>Household</b><p>Books at a fixed price and pays with Mobile Money.</p></li>
+            <li class="step s2 held"><b>GRID</b><p>Offers the job to the three nearest professionals.</p></li>
+            <li class="step s3 held"><b>Professional</b><p>Sees the pay and accepts the job.</p></li>
+            <li class="step s4 held"><b>Professional</b><p>Arrives, does the work and marks each stage.</p></li>
+            <li class="step s5 held"><b>Household</b><p>Confirms that the job is done.</p></li>
+            <li class="step s6"><b>GRID</b><p>Releases the payment to the professional.</p></li>
+          </ol>
+          <p class="hold">GRID holds the payment</p>
+        </div>
+
+        <ul class="rules">
+          <li><h3>Not delivered means refunded</h3><p>If no professional takes a job, or a bill can’t be delivered, GRID refunds the household.</p></li>
+          <li><h3>No payment is sent twice</h3><p>When a network goes quiet, GRID checks what happened to a payment. It never guesses and sends another.</p></li>
+          <li><h3>Private details stay private</h3><p>Payout numbers are encrypted. Identity documents sit in private storage that only authorised reviewers can open.</p></li>
+        </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="today wrap" aria-labelledby="today-heading">
+      <h2 id="today-heading">Where GRID is today</h2>
+      <dl>
+        <div><dt>Live</dt><dd><h3>Bill payments</h3><p>Electricity, water, TV, airtime, data and broadband, paid from MTN MoMo, Telecel Cash or AT Money.</p></dd></div>
+        <div><dt>Live</dt><dd><h3>Both apps on Google Play</h3><p>GRID for households and GRID Pro for professionals, in early access on Android.</p></dd></div>
+        <div class="ahead"><dt>Next</dt><dd><h3>Home services in Accra</h3><p>Cleaning, laundry, AC servicing and pest control, starting in East Legon, Spintex, Kwabenya and central Accra.</p></dd></div>
+        <div class="ahead"><dt>Later</dt><dd><h3>Plumbing and electrical</h3><p>A professional visits first, then quotes before any work starts.</p></dd></div>
+      </dl>
+    </section>
+
+    <section class="company" id="company" aria-labelledby="company-heading">
+      <div class="wrap">
+        <div class="company-top">
+          <h2 id="company-heading">Designed, built and run from Accra.</h2>
           <div>
-            <p class="section-label">Get in touch</p>
-            <h2 id="contact-heading">Let’s make<br>something useful.</h2>
-          </div>
-          <div class="contact-copy">
-            <p>Have a project in mind, a question or an idea to share? We’d like to hear from you.</p>
-            <a class="email-link" href="mailto:info@eigenroot.com?subject=Enquiry%20for%20Eigen">info@eigenroot.com</a>
-            <a class="button" href="mailto:info@eigenroot.com?subject=Enquiry%20for%20Eigen">Email Eigen <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <p>Eigen Root Tech Ltd is a Ghanaian company. We design the apps, build the platform behind them and run the operation, from verifying professionals to answering support.</p>
+            <p>We also build and maintain software for other businesses.</p>
           </div>
         </div>
-      </section>
+        <div class="contact" id="contact">
+          <p>Partnerships, press or a question about GRID:</p>
+          <a class="email" href="mailto:info@eigenroot.com?subject=Enquiry%20for%20Eigen">info@eigenroot.com</a>
+        </div>
+      </div>
+    </section>
     </main>
 
-    <footer class="site-footer wrap">
-      <a class="brand footer-brand" href="/" aria-label="Eigen home"><img src="/assets/eigen-wordmark.webp" width="588" height="161" alt="Eigen" loading="lazy"></a>
-      <div class="legal"><p>EIGEN ROOT TECH LTD</p><p>© 2026 Eigen. All rights reserved. · <a href="/privacy">Privacy Policy</a></p></div>
-      <a class="back-top" href="#main">Back to top <span aria-hidden="true">↑</span></a>
+    <footer class="foot">
+      <div class="wrap">
+        <div class="legal">
+          <a class="brand" href="/" aria-label="Eigen home"><img src="/assets/eigen-wordmark-white.webp" width="588" height="161" alt="Eigen" loading="lazy"></a>
+          <p>© 2026 EIGEN ROOT TECH LTD, Accra, Ghana</p>
+          <nav aria-label="Footer">
+            <a href="https://www.grid.com.gh">GRID</a>
+            <a href="https://play.google.com/store/apps/details?id=com.grid.pro">GRID Pro</a>
+            <a href="/privacy">Privacy policy</a>
+          </nav>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
